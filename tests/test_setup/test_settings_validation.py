@@ -17,11 +17,11 @@ def test_a_schema_violation_warns_and_does_not_stop():
         validate_system_config({"metadata": {"schema": "system_schema.yml"}})
 
 
-@pytest.mark.parametrize("flight", ["2017", "2019", "2025"])
-def test_flown_system_files_conform(flight):
-    system = yaml.safe_load(
-        (KITE_DIR / f"system_flown_{flight}.yaml").read_text(encoding="utf-8")
-    )
+@pytest.mark.parametrize(
+    "system_file", sorted(KITE_DIR.glob("system*.yaml")), ids=lambda p: p.stem
+)
+def test_flown_system_files_conform(system_file):
+    system = yaml.safe_load(system_file.read_text(encoding="utf-8"))
     with warnings.catch_warnings():
         warnings.simplefilter("error")
         validate_system_config(system)
