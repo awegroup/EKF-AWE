@@ -1,0 +1,32 @@
+{
+  "title": "EKF-AWE: Extended Kalman Filter for Airborne Wind Energy Systems (AWES)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Cayon, Oriol",
+      "affiliation": "Delft University of Technology"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "airborne wind energy",
+    "kite",
+    "extended Kalman filter",
+    "state estimation",
+    "wind estimation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5194/wes-10-2161-2025",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "grants": [
+    {
+      "id": "10.13039/501100000780::101084216"
+    }
+  ]
+}

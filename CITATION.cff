@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Cayon
     given-names: Oriol
-doi: 10.5281/zenodo.15269632
+doi: 10.5281/zenodo.15269631
 version: 2.0.0
 date-released: 2026-12-15
 repository-code: https://github.com/awegroup/EKF-AWE
